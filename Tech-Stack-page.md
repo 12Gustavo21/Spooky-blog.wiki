@@ -3,7 +3,7 @@
 ## Here you will learn how to navigate in the Tech Stack page!
 
 ***
-The Tech Stack page is very simple to navigate, it's have the apresentation of the page, the cards of the technologies i learned about and obviously the header and footer (which i explained in the home wiki)
+The Tech Stack page is very simple to navigate, it's have the apresentation of the page, the cards of the technologies i learned about and obviously the header and footer (which i explained in the home wiki).
 ***
 ### See previous wiki: https://github.com/12Gustavo21/Spooky-blog/wiki/About
 ***
