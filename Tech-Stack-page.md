@@ -12,7 +12,7 @@ The Tech Stack page is very simple to navigate, it's have the apresentation of t
 1. The texts are not static, they are queried directly from the Hygraph API. The texts don't have many secrets, they're just texts;
 2. I dind't explain the apresentation of the page in the next's wikis, because almost all of them pages have the same apresentation, they just change the texts.
 ***
-> ### » Technologies card Specifications «
+> ### » Technologies cards Specifications «
 ![image](https://github.com/12Gustavo21/Spooky-blog/assets/104770923/2ab7e0d8-ea9f-41a9-932b-db1f54e652ee)
 1. The card is quite simple, it's have the technology image, if the user click's in the image is redirected to the documentation of the technology;
 2. The card also have a beautiful hover effect, if the user hover the card the image looks at the cursor of the user.
